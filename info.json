@@ -1,0 +1,12 @@
+
+{
+  "name": "promethium-crafting-rework",
+  "version": "1.1.0",
+  "factorio_version": "2.0",
+  "title": "Promethium Crafting Rework",
+  "author": "Bunshaman",
+  "contact": "bunshaman on discord",
+  "dependencies": ["base >= 2.0.34",
+    "space-age"],
+  "description": "Reworks crafting promethium science to yield more productivity while traveling further from the solar system edge to the shattered planet. Greater risk should provide greater reward."
+}
